@@ -18,7 +18,7 @@ First, we built an umamplified microphone circuit that would take in inputs from
 
 The data read from a 500hz input signal showed a peak at 500hz, meaning the microphone picked up the signal and that we accurately performed an FFT, but there was alot of noise at surrounding signals. To fix unwanted noise showing up in our spectrogram, we built an amplified circuit using an LM358 OPAMP. This circuit greatly magnified the input 500hz signal and effectively killed the noise on the spectrogram
 
-<img src="" alt="Girl in a jacket">
+<img src="https://imgur.com/a/beiZMSa" alt="Girl in a jacket">
 
 
 After that, we built a high pass filter with frequency cutoff at 800hz. To build this, we used the equation fc = 1/(2piRC) and settled on R and C values 220k and 220pF, respectively. We then tested this high pass filter by sweeping frequency values from 100 to 2000hz. Dividing our Y output by X input, we got the H response of our filter. The H response describes the innate frequency response of filter. We expected our H response spectrogram to slowly rise from 200 to 800hz and flatline from there on out. We compared this then to the bode plot from our LTSpice simulation. 
