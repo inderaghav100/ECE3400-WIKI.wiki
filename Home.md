@@ -37,7 +37,7 @@ Lab 4 involved finalizing our robot and getting it ready for the final demo. Wha
 
 The algorithm to navigate through the blocks took the most time. Before we could start the algorithm we needed to master the four functions of moving- going forward, turning left, turning right, and turning around. These proved hard because we couldn't use a delay function and because arduino doesn't have a memory feature. Locking the robot in a state that executes each function without a time function was very challenging. We overcame it by using alot of variables gathered from the ultrasonic sensor- long distance, short distance. We triangulated the disance the robot was from the blocks and used that to create 7 different states the robot was in. 
 
-//STATE DIAGRAM
+https://imgur.com/a/XTZtdbS //RIGHT WALL FOLLOW
 
 The 7 states were based on the robots position respective to the walls around it. Since we used right wall follow, the robot would execute turnright(); whenever it was given the chance. This would be if it was in an empty square or just with one wall to the right. This method was issues because sometimes, when turning from one state to another, the robot could get confused and think it was in some different intermediary state and execute a different function. The solution to this was just to hard code more variables into the state diagram to make sure it would transition between states smoothly. 
 
@@ -47,7 +47,9 @@ The phototransistors was a simple addition to detect the light source. We attach
 
 Overall the final demo saw how we'll we integrated the moving, FFT, and phototransistor circuit into our robot.
 
-//FINAL PICS
+https://imgur.com/a/xpbjxL //FINAL ROBOT
+
+https://imgur.com/a/C1LoH0y //FINAL BASE STATION
 
 
  
