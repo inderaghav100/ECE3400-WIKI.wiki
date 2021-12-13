@@ -31,6 +31,10 @@ In the final part of the lab, we used an arduino FFT library, as opposed to MATL
 
 https://imgur.com/a/Ldie3JB // 500Hz response 
 
+LAB 4
+
+Lab 4 involved finalizing our robot and getting it ready for the final demo. 
+
 
  
 
