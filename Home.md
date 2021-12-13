@@ -39,7 +39,7 @@ The algorithm to navigate through the blocks took the most time. Before we could
 
 The 7 states were based on the robots position respective to the walls around it. Since we used right wall follow, the robot would execute turnright(); whenever it was given the chance. This would be if it was in an empty square or just with one wall to the right. This method was issues because sometimes, when turning from one state to another, the robot could get confused and think it was in some different intermediary state and execute a different function. The solution to this was just to hard code more variables into the state diagram to make sure it would transition between states smoothly. 
 
-The next issue was integrating our microphone with the robot. We reimplemented the amped microphone circuit and created a function that analyzed when our desired frequency would play. In order to not false start at some random high noise frequency, we smoothed out the incoming data using a running averager that averaged out the previous 10 input values. 
+The next issue was integrating our microphone with the robot. We reimplemented the amped microphone circuit and created a function that analyzed when our desired frequency would play. In order to not false start at some random high noise frequency, we smoothed out the incoming data using a running averager that averaged out the previous 10 input values. This was a good tradeoff because it prevented high input noise from affecting our decisions while not slowing down the deicions since arduino can do over a thousand calculations a second. In the demo, the frequency detection did not work because the Arduino FFT would not calculate properly. 
 
 
 
