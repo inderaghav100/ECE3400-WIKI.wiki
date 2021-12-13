@@ -33,7 +33,11 @@ https://imgur.com/a/Ldie3JB // 500Hz response
 
 LAB 4
 
-Lab 4 involved finalizing our robot and getting it ready for the final demo. 
+Lab 4 involved finalizing our robot and getting it ready for the final demo. What needed to be added to the robot was an RF communicator, a button/phototransistor circuit to detect the treasure, and an embedded algorithm to navigate through the blocks. 
+
+The algorithm to navigate through the blocks took the most time. Before we could start the algorithm we needed to master the four functions of moving- going forward, turning left, turning right, and turning around. These proved hard because we couldn't use a delay function and because arduino doesn't have a memory feature. Locking the robot in a state that executes each function without a time function was very challenging. We overcame it by using alot of variables gathered from the ultrasonic sensor- long distance, short distance. We triangulated the disance the robot was from the blocks and used that to create 7 different states the robot was in. 
+
+
 
 
  
